@@ -440,37 +440,16 @@ a {
   background: var(--color-bg);
 }
 
-.hero-slider {
+/* Background video — images/hero.mp4 (audio track stripped, and the
+   <video> is `muted` too, so it always autoplays silently). `cover`
+   fills the full-viewport hero on any aspect ratio. */
+.hero-video {
   position: absolute;
   inset: 0;
   z-index: 1;
-}
-
-.hero-slider.is-clickable {
-  cursor: pointer;
-}
-
-.hero-slide {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  background-color: transparent;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  transition: opacity 1.6s var(--ease);
-}
-
-.hero-slide.is-active {
-  opacity: 1;
-}
-
-.hero-slide:nth-child(1) {
-  background-image: url("images/hero-red.jpg");
-}
-
-.hero-slide:nth-child(2) {
-  background-image: url("images/hero-blue.jpg");
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .hero-overlay {
@@ -1501,29 +1480,12 @@ html.js-typing .hero-title {
     border-bottom: 1px solid var(--color-line);
   }
 
-  /* Mobile hero — a single landscape photo (images/hero-mobile.jpg)
-     instead of the desktop red/blue slideshow. The hero drops its
-     full-viewport height and takes the photo's own aspect ratio, so the
-     whole image shows uncropped at full width. Only the first slide is
-     kept (always visible); the rest are hidden, so a click on the
-     background (js/main.js) has nothing visible to fade between. */
+  /* Mobile hero — drops the full-viewport height and takes the video's
+     own 16:9 ratio, so the whole frame shows uncropped at full width. */
   .hero {
     height: auto;
     min-height: 0;
-    aspect-ratio: 1600 / 1204;
-  }
-
-  .hero-slide:nth-child(1) {
-    background-image: url("images/hero-mobile.jpg");
-    opacity: 1;
-  }
-
-  .hero-slide:nth-child(n + 2) {
-    display: none;
-  }
-
-  .hero-slider.is-clickable {
-    cursor: auto;
+    aspect-ratio: 16 / 9;
   }
 
   .section-placeholder {

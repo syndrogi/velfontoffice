@@ -25,9 +25,12 @@
 
 <div class="shop-gate" id="shopGate" role="dialog" aria-modal="true" aria-label="Shop access">
   <form class="shop-gate__form" id="shopGateForm">
-    <p class="shop-gate__label">VELFONT SHOP</p>
+    <img class="shop-gate__logo" src="images/gate-logo.svg" width="473" height="320" alt="Velfont">
     <p class="shop-gate__desc">Temporarily closed &mdash; admin access only.</p>
-    <input type="password" class="shop-gate__input" id="shopGateInput" placeholder="Password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <div class="shop-gate__field">
+      <input type="password" class="shop-gate__input" id="shopGateInput" placeholder="Password" aria-label="Password" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="button" class="shop-gate__toggle" id="shopGateToggle" aria-label="Show password" aria-pressed="false"></button>
+    </div>
     <button type="submit" class="shop-gate__submit">Enter</button>
     <p class="shop-gate__error" id="shopGateError" hidden>Incorrect password.</p>
   </form>

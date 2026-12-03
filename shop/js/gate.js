@@ -27,7 +27,21 @@
   var input = document.getElementById("shopGateInput");
   var error = document.getElementById("shopGateError");
   var submitBtn = form ? form.querySelector(".shop-gate__submit") : null;
+  var toggle = document.getElementById("shopGateToggle");
   if (!gate || !form || !input) return;
+
+  function setPasswordVisible(visible) {
+    input.type = visible ? "text" : "password";
+    toggle.setAttribute("aria-pressed", String(visible));
+    toggle.setAttribute("aria-label", visible ? "Hide password" : "Show password");
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      setPasswordVisible(input.type === "password");
+      input.focus();
+    });
+  }
 
   function callGate(body) {
     return fetch(GATE_URL, {

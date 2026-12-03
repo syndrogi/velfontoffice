@@ -1792,28 +1792,65 @@ html.shop-locked .shop-gate {
   text-align: center;
 }
 
-.shop-gate__label {
-  font-size: 13px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--shop-fg);
+/* Animated mark (images/gate-logo.svg) — its own <style> runs the draw-in,
+   so it plays on every load with no script. */
+.shop-gate__logo {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .shop-gate__desc {
-  margin-top: 10px;
+  margin-top: 24px;
   font-size: 12px;
   color: var(--shop-fg-muted);
 }
 
+.shop-gate__field {
+  position: relative;
+  margin-top: 24px;
+}
+
 .shop-gate__input {
   width: 100%;
-  margin-top: 24px;
   border: 1px solid var(--shop-fg);
   background: var(--shop-bg);
-  padding: 10px 12px;
+  padding: 10px 40px;
   font-size: 13px;
   text-align: center;
+}
+
+/* Show / hide toggle — swaps the eye icon via aria-pressed (set in gate.js).
+   The icon sits on ::before so the mask doesn't clip the focus ring. */
+.shop-gate__toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 100%;
+  color: var(--shop-fg-muted);
+  transition: color 150ms ease;
+}
+
+.shop-gate__toggle::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  -webkit-mask: url("images/icon-eye.svg") center / contain no-repeat;
+  mask: url("images/icon-eye.svg") center / contain no-repeat;
+}
+
+.shop-gate__toggle:hover {
+  color: var(--shop-fg);
+}
+
+.shop-gate__toggle[aria-pressed="true"]::before {
+  -webkit-mask-image: url("images/icon-eye-off.svg");
+  mask-image: url("images/icon-eye-off.svg");
 }
 
 .shop-gate__submit {

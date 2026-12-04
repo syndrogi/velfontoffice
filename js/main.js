@@ -1,15 +1,48 @@
 /**
  * VELFONT OFFICE — Hero Background Video
- * The <video> autoplays (muted, looping) straight from its HTML attributes.
+ * Phones (≤ 640px) get the light 720p file, everything else the 4K one
+ * (the <source media> attributes in index.html). The `autoplay` attribute
+ * alone isn't reliable on mobile — iOS can refuse it on the first visit —
+ * so playback is started explicitly, and if the browser still blocks it,
+ * retried on the visitor's first touch, click, or scroll.
  * Visitors who prefer reduced motion get it paused on its first frame.
  */
 (function () {
   var video = document.querySelector("#hero .hero-video");
   if (!video) return;
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  video.removeAttribute("autoplay");
-  video.pause();
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    video.removeAttribute("autoplay");
+    video.pause();
+    return;
+  }
+
+  var INTERACTION_EVENTS = ["touchstart", "click", "scroll"];
+
+  // iOS only autoplays when the *property* is muted, not just the attribute.
+  video.muted = true;
+
+  function playHeroVideo() {
+    var attempt = video.play();
+    if (attempt) attempt.catch(playOnFirstInteraction);
+  }
+
+  function playOnFirstInteraction() {
+    INTERACTION_EVENTS.forEach(function (type) {
+      window.addEventListener(type, resumeFromInteraction, { once: true, passive: true });
+    });
+  }
+
+  function resumeFromInteraction() {
+    INTERACTION_EVENTS.forEach(function (type) {
+      window.removeEventListener(type, resumeFromInteraction);
+    });
+    if (video.paused) video.play().catch(function (error) {
+      console.warn("Hero video could not start:", error);
+    });
+  }
+
+  playHeroVideo();
 })();
 
 /**

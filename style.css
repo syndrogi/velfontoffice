@@ -450,6 +450,15 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
+}
+
+/* iOS Safari draws its own play button over a video it wouldn't
+   autoplay (e.g. Low Power Mode) — hidden here; js/main.js starts the
+   video on the visitor's first touch instead. */
+.hero-video::-webkit-media-controls-start-playback-button {
+  display: none;
+  -webkit-appearance: none;
 }
 
 .hero-overlay {

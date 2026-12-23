@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hyungrok (Roy) Son</title>
-<meta name="description" content="Hyungrok (Roy) Son — portfolio and projects.">
+<meta name="description" content="Work by Hyungrok (Roy) Son: images, garments, objects, sound tools and websites.">
 <link rel="canonical" href="https://velfontoffice.com/hyungrokson/">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -16,27 +16,128 @@
 <body>
 
 <header class="site-header">
-  <a href="/" class="back-link">VELFONT OFFICE</a>
+  <a href="/" class="nav-link">Velfont Office</a>
+  <nav class="nav" aria-label="Page">
+    <a href="#about" class="nav-link">About</a>
+    <a href="https://www.instagram.com/velfontoffice/" class="nav-link">Instagram</a>
+  </nav>
 </header>
 
 <main>
-  <section class="intro">
-    <h1 class="name">Hyungrok<br>(Roy) Son</h1>
+  <h1 class="name">Hyungrok (Roy) Son</h1>
+
+  <section class="works" aria-label="Work">
+    <div class="row">
+      <a class="work is-image" href="images/laundry-vel.jpg" style="--r:2.5391">
+        <img src="images/laundry-vel.jpg" width="2600" height="1024" alt="A woman leaning on an ironing board under a line of Velfont shirts, blue sky behind" fetchpriority="high">
+        <span class="caption"><span class="title">Laundry Vel</span><span class="kind">Campaign image</span></span>
+      </a>
+    </div>
+    <article class="feature" aria-labelledby="d12-title">
+      <div class="film">
+      <video controls playsinline preload="none" width="1920" height="1080" poster="images/d12-sofa.jpg" aria-label="D12 Sofa project film, 1 minute 41 seconds">
+        <source src="video/d12-sofa.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="film-play" hidden>Play film, 1:41</button>
+      </div>
+      <div class="feature-text">
+        <div>
+          <h2 class="title" id="d12-title">D12 Sofa</h2>
+          <p class="kind">Sensors, ESP32, web page. 2026</p>
+        </div>
+        <div class="feature-body">
+          <p>Finding out whether the sofa in the 12th-floor lounge is free means riding the elevator up to look. I put a load cell under each of its four corners, so a phone on the same network can check instead.</p>
+          <p>An ESP32 reads the change in weight and serves a page that says Available or Occupied. It has no camera and does not know who is sitting. In a 24-hour test, the sofa read as occupied 88.49% of the time.</p>
+        </div>
+      </div>
+    </article>
+    <div class="row">
+      <a class="work is-image" href="images/fei-poster.jpg" style="--r:0.6469">
+        <img src="images/fei-poster.jpg" width="1035" height="1600" alt="Poster of three students jumping in front of a station exit, with the character 飛" loading="lazy">
+        <span class="caption"><span class="title">飛</span><span class="kind">Poster</span></span>
+      </a>
+      <a class="work" href="/midi-office/" style="--r:1.6000">
+        <img src="images/midi-office.jpg" width="1600" height="1000" alt="MIDI Office with its groovebox window open" loading="lazy">
+        <span class="caption"><span class="title">MIDI Office</span><span class="kind">Playable web studio</span></span>
+      </a>
+    </div>
+    <div class="row">
+      <a class="work" href="/" style="--r:1.6000">
+        <img src="images/velfont-office.jpg" width="1600" height="1000" alt="Velfont Office home page: two women in white shirts and black ties, face to face" loading="lazy">
+        <span class="caption"><span class="title">Velfont Office</span><span class="kind">Website</span></span>
+      </a>
+      <a class="work is-image" href="images/twins-red-blue.jpg" style="--r:1.5029">
+        <img src="images/twins-red-blue.jpg" width="1536" height="1022" alt="Two figures with long red and blue hair leaning together against black" loading="lazy">
+        <span class="caption"><span class="title">Red, Blue</span><span class="kind">Image for Velfont Office</span></span>
+      </a>
+    </div>
+    <div class="row">
+      <a class="work is-image" href="images/drawing.jpg" style="--r:0.7498">
+        <img src="images/drawing.jpg" width="1100" height="1467" alt="Ink drawing in a sketchbook of a face in heavy glasses held between two hands" loading="lazy">
+        <span class="caption"><span class="title">Drawing</span><span class="kind">Ink on paper</span></span>
+      </a>
+      <a class="work" href="/hyungrokson/dt-map/" style="--r:1.6000">
+        <img src="images/dt-map.jpg" width="1600" height="1000" alt="Map of linked cards showing people, projects and skills" loading="lazy">
+        <span class="caption"><span class="title">DT Map — Playing Field</span><span class="kind">Interactive map</span></span>
+      </a>
+    </div>
+    <div class="row">
+      <a class="work is-image" href="images/airplane-series.jpg" style="--r:1.3333">
+        <img src="images/airplane-series.jpg" width="1600" height="1200" alt="Line drawing of an auction room mounted on the back of a stretched canvas" loading="lazy">
+        <span class="caption"><span class="title">Airplane Series</span><span class="kind">Drawing and collage</span></span>
+      </a>
+      <a class="work" href="/beta-office/" style="--r:1.6000">
+        <img src="images/beta-office.jpg" width="1600" height="1000" alt="Beta Office desktop with a calendar and keyboard-shortcut tiles" loading="lazy">
+        <span class="caption"><span class="title">Beta Office</span><span class="kind">Interaction experiments</span></span>
+      </a>
+    </div>
   </section>
 
-  <section class="projects" id="projects">
-    <h2 class="section-label">Projects</h2>
-    <ul class="project-list">
-      <li class="project-item">
-        <a class="project-link" href="/hyungrokson/dt-map/">DT MAP — PLAYING FIELD</a>
-      </li>
-    </ul>
+  <section class="about" id="about">
+    <p class="statement">Creative Technology is intentionally broad because it connects different forms of making rather than defining one specific medium.</p>
+    <p class="about-note">I make images, garments, objects, sound tools and websites, mostly under <a href="/">Velfont Office</a>. The people and ideas behind the work are on the <a href="/hyungrokson/dt-map/">DT Map</a>.</p>
   </section>
 </main>
 
 <footer class="site-footer">
   <span>&copy; 2026 Hyungrok (Roy) Son</span>
 </footer>
+
+<dialog class="viewer" id="viewer" aria-label="Enlarged image">
+  <button type="button" class="viewer-close" aria-label="Close image"><img alt=""></button>
+</dialog>
+
+<script>
+  // Keep the cover clean: native controls appear once the film starts.
+  (function () {
+    var video = document.querySelector(".film video");
+    var play = document.querySelector(".film-play");
+    video.controls = false;
+    play.hidden = false;
+    play.addEventListener("click", function () {
+      play.hidden = true;
+      video.controls = true;
+      video.focus();
+      video.play();
+    });
+  })();
+
+  // Image-only works enlarge in place; without JS the link opens the file.
+  (function () {
+    var viewer = document.getElementById("viewer");
+    var big = viewer.querySelector("img");
+    document.querySelectorAll(".is-image").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        big.src = link.href;
+        big.alt = link.querySelector("img").alt;
+        viewer.showModal();
+      });
+    });
+    viewer.addEventListener("click", function () { viewer.close(); });
+  })();
+</script>
 
 </body>
 </html>

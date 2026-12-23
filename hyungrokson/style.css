@@ -140,12 +140,12 @@ main {
   color: var(--color-hover);
 }
 
-.feature video {
+.film video {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
-  background: #ff5e1f;
+  background: #000;
 }
 
 .film {
@@ -171,9 +171,8 @@ main {
 .film-play::before {
   content: "";
   position: absolute;
-  /* The empty patch of the cover, between the caption and the sofa. */
-  left: 36%;
-  top: 80%;
+  left: 50%;
+  top: 50%;
   width: clamp(40px, 5.5vw, 96px);
   aspect-ratio: 1;
   border-radius: 50%;
@@ -184,28 +183,97 @@ main {
   transition: background-color 180ms var(--ease);
 }
 
+/* The D12 cover is busy in the middle; its free patch is lower left. */
+video[poster*="d12-sofa"] + .film-play::before {
+  left: 36%;
+  top: 80%;
+}
+
 .film-play:hover::before {
   background-color: var(--color-hover);
 }
 
-.feature-text {
+.works-small {
+  padding-top: 160px;
+}
+
+.works-small .caption {
+  font-size: 15px;
+}
+
+.section-title {
+  font-size: clamp(30px, 4.6vw, 80px);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  margin-bottom: -16px;
+}
+
+.project-title {
+  font-size: clamp(44px, 10.6vw, 186px);
+  letter-spacing: -0.035em;
+  line-height: 1;
+  margin: 24px 0 32px -0.05em;
+}
+
+.project-intro {
   display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: var(--gap);
-  padding-top: 12px;
+  grid-template-columns: 2fr 1fr;
+  gap: 48px var(--gap);
+  padding: 24px 0 56px;
+}
+
+.project-text {
+  display: grid;
+  gap: 0.8em;
+  align-content: start;
+  max-width: 30em;
+  font-size: clamp(20px, 1.75vw, 30px);
+  letter-spacing: -0.01em;
+  line-height: 1.32;
+}
+
+.project-text a,
+.facts a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.project-text a:hover,
+.facts a:hover,
+.next:hover {
+  color: var(--color-hover);
+}
+
+.facts {
+  display: grid;
+  gap: 16px;
+  align-content: start;
   font-size: 17px;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
-.feature-text .title {
-  font-size: inherit;
+.facts dt {
+  color: var(--color-fg-muted);
 }
 
-.feature-body {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--gap);
-  line-height: 1.45;
+.next {
+  display: block;
+  padding: 160px 0 96px;
+  font-size: clamp(30px, 4.6vw, 80px);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  transition: color 180ms var(--ease);
+}
+
+.sketch canvas {
+  display: block;
+  width: min(100%, 80vh) !important;
+  height: auto !important;
+}
+
+.sketch-note {
+  margin-top: 24px;
 }
 
 .about {
@@ -296,10 +364,33 @@ main {
     width: 100%;
   }
 
-  .feature-text,
-  .feature-body {
+  /* Small works sit two to a line instead of stacking. */
+  .works-small {
+    padding-top: 96px;
+  }
+
+  .works-small .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: dense;
+    gap: 28px 12px;
+  }
+
+  .works-small .work[style*="--r:3"] {
+    grid-column: 1 / -1;
+  }
+
+  .section-title {
+    margin-bottom: 0;
+  }
+
+  .project-intro {
     grid-template-columns: 1fr;
-    gap: 14px;
+    padding: 0 0 16px;
+  }
+
+  .next {
+    padding: 96px 0 72px;
   }
 
   .about {

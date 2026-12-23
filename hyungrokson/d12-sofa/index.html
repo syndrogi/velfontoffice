@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D12 Sofa | Hyungrok (Roy) Son</title>
+<meta name="description" content="A sofa that reports whether it is free, using four load cells and an ESP32.">
+<link rel="canonical" href="https://velfontoffice.com/hyungrokson/d12-sofa/">
+<link rel="stylesheet" href="/hyungrokson/style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/hyungrokson/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="/hyungrokson/" class="nav-link">Hyungrok (Roy) Son</a>
+  <nav class="nav" aria-label="Page">
+    <a href="/hyungrokson/#about" class="nav-link">About</a>
+    <a href="https://www.instagram.com/velfontoffice/" class="nav-link">Instagram</a>
+    <a href="mailto:velfont0000@gmail.com" class="nav-link">Email</a>
+  </nav>
+</header>
+
+<main>
+  <h1 class="project-title">D12 Sofa</h1>
+
+  <section class="works" aria-label="D12 Sofa">
+    <div class="film">
+      <video controls playsinline preload="none" width="1920" height="1080" poster="/hyungrokson/images/d12-sofa.jpg" aria-label="D12 Sofa project film, 1 minute 41 seconds">
+        <source src="/hyungrokson/video/d12-sofa.mp4" type="video/mp4">
+      </video>
+      <button type="button" class="film-play" hidden>Play film, 1:41</button>
+    </div>
+    <div class="project-intro">
+      <div class="project-text">
+        <p>Finding out whether the sofa in the 12th-floor lounge is free means riding the elevator up to look. I put a load cell under each of its four corners, so a phone on the same network can check instead.</p>
+        <p>An ESP32 reads the change in weight and serves a page that says Available or Occupied. It has no camera and does not know who is sitting. A backpack counts as a person.</p>
+        <p>In a 24-hour test, the sofa read as occupied 88.49% of the time.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Work</dt><dd>Object, electronics, web page, film</dd></div>
+        <div><dt>Built with</dt><dd>Four 50 kg load cells, HX711, ESP32</dd></div>
+      </dl>
+    </div>
+    <div class="row">
+      <a class="work is-image" href="/hyungrokson/images/d12-00.jpg" style="--r:1.7798">
+        <img src="/hyungrokson/images/d12-00.jpg" width="1600" height="899" alt="Diagram of four load cells wired to an amplifier and an ESP32" loading="lazy">
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/d12-03.jpg" style="--r:1.7798">
+        <img src="/hyungrokson/images/d12-03.jpg" width="1600" height="899" alt="Graph of the sensor signal crossing two thresholds, next to the code" loading="lazy">
+      </a>
+    </div>
+    <div class="row">
+      <a class="work is-image" href="/hyungrokson/images/d12-02.jpg" style="--r:1.7798">
+        <img src="/hyungrokson/images/d12-02.jpg" width="1600" height="899" alt="Grid of process photos and orange squares" loading="lazy">
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/d12-04.jpg" style="--r:1.7798">
+        <img src="/hyungrokson/images/d12-04.jpg" width="1600" height="899" alt="Chart: the sofa read as occupied 88.49 percent of a 24-hour test" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <a class="next" href="/hyungrokson/vel-fontaine/"><span class="kind">Next</span> Vel Fontaine</a>
+</main>
+
+<footer class="site-footer">
+  <span>&copy; 2026 Hyungrok (Roy) Son</span>
+</footer>
+
+</body>
+</html>

@@ -4,21 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hyungrok (Roy) Son</title>
-<meta name="description" content="Work by Hyungrok (Roy) Son: images, garments, objects, sound tools and websites.">
+<meta name="description" content="Work by Hyungrok (Roy) Son: images, garments, objects, film, sound tools and websites.">
 <link rel="canonical" href="https://velfontoffice.com/hyungrokson/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/hyungrokson/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 <link rel="icon" href="/favicon.ico">
 <link rel="manifest" href="/site.webmanifest">
+<script src="/hyungrokson/script.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <a href="/" class="nav-link">Velfont Office</a>
   <nav class="nav" aria-label="Page">
-    <a href="#about" class="nav-link">About</a>
+    <a href="/hyungrokson/#about" class="nav-link">About</a>
     <a href="https://www.instagram.com/velfontoffice/" class="nav-link">Instagram</a>
     <a href="mailto:velfont0000@gmail.com" class="nav-link">Email</a>
   </nav>
@@ -27,76 +28,116 @@
 <main>
   <h1 class="name">Hyungrok (Roy) Son</h1>
 
-  <section class="works" aria-label="Work">
+  <section class="works" aria-label="Main projects">
     <div class="row">
-      <a class="work is-image" href="images/laundry-vel.jpg" style="--r:2.5391">
-        <img src="images/laundry-vel.jpg" width="2600" height="1024" alt="A woman leaning on an ironing board under a line of Velfont shirts, blue sky behind" fetchpriority="high">
-        <span class="caption"><span class="title">Laundry Vel</span><span class="kind">Campaign image</span></span>
+      <a class="work" href="/hyungrokson/velfont-office/" style="--r:2.5391">
+        <img src="/hyungrokson/images/laundry-vel.jpg" width="2600" height="1024" alt="A woman leaning on an ironing board under a line of Velfont shirts" fetchpriority="high">
+        <span class="caption"><span class="title">Velfont Office</span><span class="kind">Identity, garments, images, film</span></span>
       </a>
     </div>
-    <article class="feature" aria-labelledby="d12-title">
-      <div class="film">
-      <video controls playsinline preload="none" width="1920" height="1080" poster="images/d12-sofa.jpg" aria-label="D12 Sofa project film, 1 minute 41 seconds">
-        <source src="video/d12-sofa.mp4" type="video/mp4">
-      </video>
-      <button type="button" class="film-play" hidden>Play film, 1:41</button>
-      </div>
-      <div class="feature-text">
-        <div>
-          <h2 class="title" id="d12-title">D12 Sofa</h2>
-          <p class="kind">Sensors, ESP32, web page. 2026</p>
-        </div>
-        <div class="feature-body">
-          <p>Finding out whether the sofa in the 12th-floor lounge is free means riding the elevator up to look. I put a load cell under each of its four corners, so a phone on the same network can check instead.</p>
-          <p>An ESP32 reads the change in weight and serves a page that says Available or Occupied. It has no camera and does not know who is sitting. In a 24-hour test, the sofa read as occupied 88.49% of the time.</p>
-        </div>
-      </div>
-    </article>
     <div class="row">
-      <a class="work is-image" href="images/fei-poster.jpg" style="--r:0.6469">
-        <img src="images/fei-poster.jpg" width="1035" height="1600" alt="Poster of three students jumping in front of a station exit, with the character 飛" loading="lazy">
+      <a class="work" href="/hyungrokson/d12-sofa/" style="--r:1.7778">
+        <img src="/hyungrokson/images/d12-sofa.jpg" width="1920" height="1080" alt="Orange D12 cover with a black leather sofa" loading="lazy">
+        <span class="caption"><span class="title">D12 Sofa</span><span class="kind">A sofa that says if it is free. 2026</span></span>
+      </a>
+    </div>
+    <div class="row">
+      <a class="work" href="/hyungrokson/vel-fontaine/" style="--r:0.7500">
+        <img src="/hyungrokson/images/vel-poster.jpg" width="1500" height="2000" alt="Yellow hand-lettered Vel Fontaine poster" loading="lazy">
+        <span class="caption"><span class="title">Vel Fontaine</span><span class="kind">A character, then an AI double. 2023, 2026</span></span>
+      </a>
+      <a class="work" href="/hyungrokson/ff0000-syndrome/" style="--r:1.7798">
+        <img src="/hyungrokson/images/ff0000-03.jpg" width="1600" height="899" alt="A person pasting red-striped sheets on a wall covered in torn posters" loading="lazy">
+        <span class="caption"><span class="title">FF0000 Syndrome</span><span class="kind">Film, 3 min. 2023</span></span>
+      </a>
+    </div>
+    <div class="row">
+      <a class="work" href="/hyungrokson/chair-and-set/" style="--r:1.3333">
+        <img src="/hyungrokson/images/room.jpg" width="2000" height="1500" alt="Model room with a keyboard, a low chair and a round window" loading="lazy">
+        <span class="caption"><span class="title">Chair and Set</span><span class="kind">Cardboard model. 2024</span></span>
+      </a>
+      <a class="work" href="/hyungrokson/flash-duel/" style="--r:1.5000">
+        <img src="/hyungrokson/images/duel.jpg" width="1620" height="1080" alt="Two cartoon martial artists fire camera flashes at each other" loading="lazy">
+        <span class="caption"><span class="title">Flash Duel</span><span class="kind">Game with real camera flashes. 2026</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="works works-small" aria-labelledby="more">
+    <h2 class="section-title" id="more">More work</h2>
+    <div class="row">
+      <a class="work is-image" href="/hyungrokson/images/fei-poster.jpg" style="--r:0.6469">
+        <img src="/hyungrokson/images/fei-poster.jpg" width="1035" height="1600" alt="Poster of three students jumping, with the character 飛" loading="lazy">
         <span class="caption"><span class="title">飛</span><span class="kind">Poster</span></span>
       </a>
+      <a class="work is-image" href="/hyungrokson/images/triptych.jpg" style="--r:1.5456">
+        <img src="/hyungrokson/images/triptych.jpg" width="2000" height="1294" alt="Blue, yellow and orange prints that join into one figure" loading="lazy">
+        <span class="caption"><span class="title">Triptych</span><span class="kind">Print, 2024</span></span>
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/etching.jpg" style="--r:0.7500">
+        <img src="/hyungrokson/images/etching.jpg" width="1200" height="1600" alt="Dense dark etching of tangled creatures" loading="lazy">
+        <span class="caption"><span class="title">Etching</span><span class="kind">2024</span></span>
+      </a>
       <a class="work" href="/midi-office/" style="--r:1.6000">
-        <img src="images/midi-office.jpg" width="1600" height="1000" alt="MIDI Office with its groovebox window open" loading="lazy">
-        <span class="caption"><span class="title">MIDI Office</span><span class="kind">Playable web studio</span></span>
+        <img src="/hyungrokson/images/midi-office.jpg" width="1600" height="1000" alt="MIDI Office with its groovebox window open" loading="lazy">
+        <span class="caption"><span class="title">MIDI Office</span><span class="kind">Web studio</span></span>
       </a>
     </div>
     <div class="row">
-      <a class="work" href="/" style="--r:1.6000">
-        <img src="images/velfont-office.jpg" width="1600" height="1000" alt="Velfont Office home page: two women in white shirts and black ties, face to face" loading="lazy">
-        <span class="caption"><span class="title">Velfont Office</span><span class="kind">Website</span></span>
+      <a class="work is-image" href="/hyungrokson/images/mask.jpg" style="--r:0.7500">
+        <img src="/hyungrokson/images/mask.jpg" width="768" height="1024" alt="A person holding a mask of paper feathers and red wire" loading="lazy">
+        <span class="caption"><span class="title">Mask</span><span class="kind">2023</span></span>
       </a>
-      <a class="work is-image" href="images/twins-red-blue.jpg" style="--r:1.5029">
-        <img src="images/twins-red-blue.jpg" width="1536" height="1022" alt="Two figures with long red and blue hair leaning together against black" loading="lazy">
-        <span class="caption"><span class="title">Red, Blue</span><span class="kind">Image for Velfont Office</span></span>
+      <a class="work is-image" href="/hyungrokson/images/syndrogi.jpg" style="--r:3.2362">
+        <img src="/hyungrokson/images/syndrogi.jpg" width="2000" height="618" alt="Six black and white abstract drawings in a row" loading="lazy">
+        <span class="caption"><span class="title">Syndrogi</span><span class="kind">Drawing series, 2024</span></span>
+      </a>
+      <a class="work" href="/hyungrokson/clock/" style="--r:1.0000">
+        <img src="/hyungrokson/images/clock.jpg" width="600" height="600" alt="A beige terminal showing a changing number" loading="lazy">
+        <span class="caption"><span class="title">Clock</span><span class="kind">p5.js, 2026</span></span>
       </a>
     </div>
     <div class="row">
-      <a class="work is-image" href="images/drawing.jpg" style="--r:0.7498">
-        <img src="images/drawing.jpg" width="1100" height="1467" alt="Ink drawing in a sketchbook of a face in heavy glasses held between two hands" loading="lazy">
-        <span class="caption"><span class="title">Drawing</span><span class="kind">Ink on paper</span></span>
+      <a class="work is-image" href="/hyungrokson/images/drawing.jpg" style="--r:0.7498">
+        <img src="/hyungrokson/images/drawing.jpg" width="1100" height="1467" alt="Ink drawing of a face in heavy glasses held between two hands" loading="lazy">
+        <span class="caption"><span class="title">Drawing</span><span class="kind">Ink</span></span>
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/shutter-poster.jpg" style="--r:1.4140">
+        <img src="/hyungrokson/images/shutter-poster.jpg" width="1800" height="1273" alt="Black and white film poster of a person taking a photo in the street" loading="lazy">
+        <span class="caption"><span class="title">I Pressed the Shutter</span><span class="kind">Poster for a film by Seohyun Hwang</span></span>
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/vessel.jpg" style="--r:0.7500">
+        <img src="/hyungrokson/images/vessel.jpg" width="1200" height="1600" alt="Wire outline of a vase" loading="lazy">
+        <span class="caption"><span class="title">Vessel</span><span class="kind">Wire, 2024</span></span>
       </a>
       <a class="work" href="/hyungrokson/dt-map/" style="--r:1.6000">
-        <img src="images/dt-map.jpg" width="1600" height="1000" alt="Map of linked cards showing people, projects and skills" loading="lazy">
-        <span class="caption"><span class="title">DT Map — Playing Field</span><span class="kind">Interactive map</span></span>
+        <img src="/hyungrokson/images/dt-map.jpg" width="1600" height="1000" alt="Map of linked cards showing people, projects and skills" loading="lazy">
+        <span class="caption"><span class="title">DT Map</span><span class="kind">Interactive map</span></span>
       </a>
     </div>
     <div class="row">
-      <a class="work is-image" href="images/airplane-series.jpg" style="--r:1.3333">
-        <img src="images/airplane-series.jpg" width="1600" height="1200" alt="Line drawing of an auction room mounted on the back of a stretched canvas" loading="lazy">
-        <span class="caption"><span class="title">Airplane Series</span><span class="kind">Drawing and collage</span></span>
+      <a class="work is-image" href="/hyungrokson/images/airplane-series.jpg" style="--r:1.3333">
+        <img src="/hyungrokson/images/airplane-series.jpg" width="1600" height="1200" alt="Line drawing of an auction room on the back of a stretched canvas" loading="lazy">
+        <span class="caption"><span class="title">Airplane Series</span><span class="kind">Drawing</span></span>
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/apple.jpg" style="--r:1.0000">
+        <img src="/hyungrokson/images/apple.jpg" width="1400" height="1400" alt="Apple logo filled with the parts of a taken-apart MacBook" loading="lazy">
+        <span class="caption"><span class="title">Disassembly</span><span class="kind">Digital collage, 2024</span></span>
+      </a>
+      <a class="work is-image" href="/hyungrokson/images/head.jpg" style="--r:1.0000">
+        <img src="/hyungrokson/images/head.jpg" width="1200" height="1200" alt="Head form built from slotted cardboard" loading="lazy">
+        <span class="caption"><span class="title">Head</span><span class="kind">Cardboard, 2024</span></span>
       </a>
       <a class="work" href="/beta-office/" style="--r:1.6000">
-        <img src="images/beta-office.jpg" width="1600" height="1000" alt="Beta Office desktop with a calendar and keyboard-shortcut tiles" loading="lazy">
-        <span class="caption"><span class="title">Beta Office</span><span class="kind">Interaction experiments</span></span>
+        <img src="/hyungrokson/images/beta-office.jpg" width="1600" height="1000" alt="Beta Office desktop with a calendar and tiles" loading="lazy">
+        <span class="caption"><span class="title">Beta Office</span><span class="kind">Web experiments</span></span>
       </a>
     </div>
   </section>
 
   <section class="about" id="about">
     <p class="statement">Creative Technology is intentionally broad because it connects different forms of making rather than defining one specific medium.</p>
-    <p class="about-note">I make images, garments, objects, sound tools and websites, mostly under <a href="/">Velfont Office</a>. The people and ideas behind the work are on the <a href="/hyungrokson/dt-map/">DT Map</a>.</p>
+    <p class="about-note">I study Design and Technology at Parsons. I make images, garments, objects, sound tools and websites, mostly under <a href="/hyungrokson/velfont-office/">Velfont Office</a>. The people and ideas behind the work are on the <a href="/hyungrokson/dt-map/">DT Map</a>.</p>
     <p class="about-note"><a href="mailto:velfont0000@gmail.com">velfont0000@gmail.com</a></p>
   </section>
 </main>
@@ -104,42 +145,6 @@
 <footer class="site-footer">
   <span>&copy; 2026 Hyungrok (Roy) Son</span>
 </footer>
-
-<dialog class="viewer" id="viewer" aria-label="Enlarged image">
-  <button type="button" class="viewer-close" aria-label="Close image"><img alt=""></button>
-</dialog>
-
-<script>
-  // Keep the cover clean: native controls appear once the film starts.
-  (function () {
-    var video = document.querySelector(".film video");
-    var play = document.querySelector(".film-play");
-    video.controls = false;
-    play.hidden = false;
-    play.addEventListener("click", function () {
-      play.hidden = true;
-      video.controls = true;
-      video.focus();
-      video.play();
-    });
-  })();
-
-  // Image-only works enlarge in place; without JS the link opens the file.
-  (function () {
-    var viewer = document.getElementById("viewer");
-    var big = viewer.querySelector("img");
-    document.querySelectorAll(".is-image").forEach(function (link) {
-      link.addEventListener("click", function (e) {
-        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-        e.preventDefault();
-        big.src = link.href;
-        big.alt = link.querySelector("img").alt;
-        viewer.showModal();
-      });
-    });
-    viewer.addEventListener("click", function () { viewer.close(); });
-  })();
-</script>
 
 </body>
 </html>

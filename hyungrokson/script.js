@@ -2,6 +2,22 @@
 document.querySelectorAll(".film").forEach(function (film) {
   var video = film.querySelector("video");
   var play = film.querySelector(".film-play");
+  // YouTube films load nothing from YouTube until play. Without JS the link opens it there.
+  if (play.dataset.youtube) {
+    play.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + play.dataset.youtube + "?autoplay=1&playsinline=1&rel=0";
+      frame.title = film.querySelector("img").alt;
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.allowFullscreen = true;
+      film.replaceChildren(frame);
+      frame.focus();
+    });
+    return;
+  }
   video.controls = false;
   play.hidden = false;
   play.addEventListener("click", function () {

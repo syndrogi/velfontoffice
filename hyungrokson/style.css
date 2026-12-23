@@ -140,7 +140,11 @@ main {
   color: var(--color-hover);
 }
 
-.film video {
+.film video,
+.film img,
+.film iframe {
+  border: 0;
+  object-fit: cover;
   display: block;
   width: 100%;
   height: auto;
@@ -184,7 +188,7 @@ main {
 }
 
 /* The D12 cover is busy in the middle; its free patch is lower left. */
-video[poster*="d12-sofa"] + .film-play::before {
+img[src*="d12-sofa"] + .film-play::before {
   left: 36%;
   top: 80%;
 }
